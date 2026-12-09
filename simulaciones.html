@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#060709">
+  <title>Simulaciones · NOKTAR LAB</title>
+  <meta name="description" content="Módulo de simulaciones de NOKTAR LAB: geometría paramétrica, WebGL, física de luz y coordinación BIM.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23060709'/%3E%3Cpath d='M8 23V9l10 14V9M22 9v14' fill='none' stroke='%23ECEAE4' stroke-width='2.2' stroke-linecap='square'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="lib/tokens.css">
+  <link rel="stylesheet" href="lib/lenis/lenis.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="page-sub">
+  <header class="topbar is-scrolled" id="top">
+    <a class="brand" href="index.html" aria-label="NOKTAR LAB — Volver al inicio">
+      <svg class="brand-mark" viewBox="0 0 28 18" aria-hidden="true">
+        <path d="M2 16V2l11 14V2M19 2v14M19 9h7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter"/>
+      </svg>
+      <span>NOKTAR LAB</span>
+    </a>
+
+    <nav class="nav" aria-label="Principal">
+      <a href="renders.html"><span>Renders</span><i aria-hidden="true">+</i></a>
+      <a href="simulaciones.html" aria-current="page"><span>Simulaciones</span><i aria-hidden="true">+</i></a>
+      <a href="proyectos.html"><span>Proyectos</span><i aria-hidden="true">+</i></a>
+    </nav>
+
+    <a class="nav-cta" href="index.html">← Inicio</a>
+  </header>
+
+  <main class="sub-main">
+    <section class="simulations" id="simulaciones" aria-labelledby="t-sim">
+      <header class="section-head">
+        <div>
+          <h1 class="sub-title" id="t-sim">Simulaciones</h1>
+          <p class="section-lead">Módulo de experimentación computacional: geometría paramétrica, física de fluidos y luz, análisis ambiental y prototipos 3D en tiempo real.</p>
+        </div>
+      </header>
+
+      <div class="ledger">
+        <div class="ledger-row">
+          <span class="ledger-id tabular">S·01</span>
+          <h2>Geometría Paramétrica &amp; Sistemas</h2>
+          <p>Modelado algorítmico de envolventes, estructuras geodésicas y optimización formal en NURBS.</p>
+          <span class="ledger-tools">Rhino 8 · Grasshopper · Python</span>
+        </div>
+        <div class="ledger-row">
+          <span class="ledger-id tabular">S·02</span>
+          <h2>Entornos 3D Interactivos WebGL</h2>
+          <p>Escenas en tiempo real en navegador con control de cámara, recorrido por scroll y compresión Draco.</p>
+          <span class="ledger-tools">Three.js · GSAP · Blender · GLTF</span>
+        </div>
+        <div class="ledger-row">
+          <span class="ledger-id tabular">S·03</span>
+          <h2>Física de Luz, Agua y Tiempo Real</h2>
+          <p>Estudios de iluminación física, fluidos y recorridos arquitectónicos con trazado de rayos.</p>
+          <span class="ledger-tools">Blender Cycles · Unreal Engine 5 · DaVinci&nbsp;Resolve</span>
+        </div>
+        <div class="ledger-row">
+          <span class="ledger-id tabular">S·04</span>
+          <h2>Coordinación BIM &amp; Automatización</h2>
+          <p>Modelado constructivo, auditoría de parámetros y herramientas a medida para flujos de obra.</p>
+          <span class="ledger-tools">Revit 2027 · pyRevit · AutoCAD</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="contact" id="contacto">
+    <div class="contact-inner">
+      <div class="contact-main">
+        <h2>Disponible para estudios de arquitectura y proyectos CGI</h2>
+        <p>Escríbeme para oportunidades laborales en arquitectura, diseño de interiores, BIM o encargos de visualización 3D.</p>
+      </div>
+      <div class="contact-actions">
+        <div class="email-bar">
+          <a class="email-address" href="mailto:n00254578@upn.pe">n00254578@upn.pe</a>
+          <button class="btn-copy" id="copy-email" type="button" data-email="n00254578@upn.pe">Copiar correo</button>
+        </div>
+        <div class="social-links">
+          <a class="btn btn-ghost" href="renders.html">Renders →</a>
+          <a class="btn btn-ghost" href="proyectos.html">Proyectos →</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bar">
+      <span>NOKTAR LAB · Clinton</span>
+      <span class="tabular">Lima, Perú · 2026</span>
+      <span>Todos los derechos reservados</span>
+    </div>
+  </footer>
+
+  <script src="lib/gsap/gsap.min.js"></script>
+  <script src="lib/gsap/ScrollTrigger.min.js"></script>
+  <script src="lib/lenis/lenis.min.js"></script>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

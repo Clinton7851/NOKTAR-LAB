@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#060709">
+  <title>Proyectos · NOKTAR LAB</title>
+  <meta name="description" content="Proyectos de arquitectura, sostenibilidad e infraestructura de NOKTAR LAB, incluyendo la tesis CITE H2.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23060709'/%3E%3Cpath d='M8 23V9l10 14V9M22 9v14' fill='none' stroke='%23ECEAE4' stroke-width='2.2' stroke-linecap='square'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="lib/tokens.css">
+  <link rel="stylesheet" href="lib/lenis/lenis.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="page-sub">
+  <header class="topbar is-scrolled" id="top">
+    <a class="brand" href="index.html" aria-label="NOKTAR LAB — Volver al inicio">
+      <svg class="brand-mark" viewBox="0 0 28 18" aria-hidden="true">
+        <path d="M2 16V2l11 14V2M19 2v14M19 9h7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter"/>
+      </svg>
+      <span>NOKTAR LAB</span>
+    </a>
+
+    <nav class="nav" aria-label="Principal">
+      <a href="renders.html"><span>Renders</span><i aria-hidden="true">+</i></a>
+      <a href="simulaciones.html"><span>Simulaciones</span><i aria-hidden="true">+</i></a>
+      <a href="proyectos.html" aria-current="page"><span>Proyectos</span><i aria-hidden="true">+</i></a>
+    </nav>
+
+    <a class="nav-cta" href="index.html">← Inicio</a>
+  </header>
+
+  <main class="sub-main">
+    <section class="projects" id="proyectos" aria-labelledby="t-proyectos">
+      <header class="section-head">
+        <div>
+          <h1 class="sub-title" id="t-proyectos">Proyectos</h1>
+          <p class="section-lead">Arquitectura, sostenibilidad e infraestructura. Cada proyecto enlaza a su experiencia interactiva y documentación técnica.</p>
+        </div>
+      </header>
+
+      <div class="thesis-grid">
+        <div class="thesis-copy">
+          <h2>CITE Agroindustrial<br>Hidrógeno verde</h2>
+          <p>Tesis de arquitectura en Chancay, Perú. Propone el agua como vector de energía industrial: una planta articulada alrededor de un domo central fotovoltaico y un centro de datos enfriado por agua bajo el espejo principal.</p>
+          <dl class="specs thesis-specs">
+            <div><dt>Ubicación</dt><dd>Chancay, Perú</dd></div>
+            <div><dt>Escala</dt><dd>Infraestructura agroindustrial + sostenibilidad</dd></div>
+            <div><dt>Entrega web</dt><dd>Landing 3D en Three.js + Libro técnico en Astro</dd></div>
+          </dl>
+          <div class="thesis-actions">
+            <a class="btn btn-primary" href="https://clinton7851.github.io/CITE/" target="_blank" rel="noopener">
+              <span>Abrir landing 3D</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square"/></svg>
+            </a>
+            <a class="btn btn-ghost" href="https://clinton7851.github.io/CITE/libro/" target="_blank" rel="noopener">Ver libro completo</a>
+          </div>
+        </div>
+        <figure class="thesis-figure">
+          <img src="media/cite-h2.webp" width="1600" height="1067" alt="Vista aérea del conjunto arquitectónico CITE H2 con el domo geodésico central frente al mar">
+          <figcaption class="tabular">P·01 · PROYECTO DE TESIS PUBLICADO · EXPERIENCIA EXTERNA</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="contact" id="contacto">
+    <div class="contact-inner">
+      <div class="contact-main">
+        <h2>Disponible para estudios de arquitectura y proyectos CGI</h2>
+        <p>Escríbeme para oportunidades laborales en arquitectura, diseño de interiores, BIM o encargos de visualización 3D.</p>
+      </div>
+      <div class="contact-actions">
+        <div class="email-bar">
+          <a class="email-address" href="mailto:n00254578@upn.pe">n00254578@upn.pe</a>
+          <button class="btn-copy" id="copy-email" type="button" data-email="n00254578@upn.pe">Copiar correo</button>
+        </div>
+        <div class="social-links">
+          <a class="btn btn-ghost" href="renders.html">Renders →</a>
+          <a class="btn btn-ghost" href="simulaciones.html">Simulaciones →</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bar">
+      <span>NOKTAR LAB · Clinton</span>
+      <span class="tabular">Lima, Perú · 2026</span>
+      <span>Todos los derechos reservados</span>
+    </div>
+  </footer>
+
+  <script src="lib/gsap/gsap.min.js"></script>
+  <script src="lib/gsap/ScrollTrigger.min.js"></script>
+  <script src="lib/lenis/lenis.min.js"></script>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

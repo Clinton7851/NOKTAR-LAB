@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#060709">
+  <title>NOKTAR LAB · Arquitectura, Renders, Simulaciones y Proyectos</title>
+  <meta name="description" content="NOKTAR LAB: laboratorio de arquitectura, visualización CGI, simulaciones paramétricas y proyectos de sostenibilidad.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23060709'/%3E%3Cpath d='M8 23V9l10 14V9M22 9v14' fill='none' stroke='%23ECEAE4' stroke-width='2.2' stroke-linecap='square'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="lib/tokens.css">
+  <link rel="stylesheet" href="lib/lenis/lenis.css">
+  <link rel="stylesheet" href="styles.css">
+  <script type="importmap">
+  { "imports": {
+      "three": "./lib/three/three.module.js",
+      "three/addons/": "./lib/three/addons/"
+  } }
+  </script>
+</head>
+<body class="page-home">
+  <header class="topbar" id="top">
+    <a class="brand" href="index.html" aria-label="NOKTAR LAB — Inicio">
+      <svg class="brand-mark" viewBox="0 0 28 18" aria-hidden="true">
+        <path d="M2 16V2l11 14V2M19 2v14M19 9h7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter"/>
+      </svg>
+      <span>NOKTAR LAB</span>
+    </a>
+
+    <nav class="nav" aria-label="Principal">
+      <a href="renders.html"><span>Renders</span><i aria-hidden="true">+</i></a>
+      <a href="simulaciones.html"><span>Simulaciones</span><i aria-hidden="true">+</i></a>
+      <a href="proyectos.html"><span>Proyectos</span><i aria-hidden="true">+</i></a>
+    </nav>
+
+    <a class="nav-cta" href="mailto:n00254578@upn.pe">Contacto</a>
+  </header>
+
+  <main>
+    <!-- Pista de scroll 360svh: baja para traer al frente cada esfera una a la vez -->
+    <div class="portal-track" id="portal-track">
+      <section class="hero-hud is-sticky" id="inicio" aria-label="Portal orbital NOKTAR LAB">
+        <div class="hud-grid" aria-hidden="true"></div>
+
+        <!-- Tipografía vertical gigante al fondo -->
+        <div class="hud-vertical-type" aria-hidden="true">
+          <span class="vt-word" id="vt-word">NOKTAR</span>
+          <span class="vt-code tabular" id="vt-code">26</span>
+        </div>
+
+        <!-- Escenario 3D: centro libre para pieza insignia + 3 esferas orbitales clicables -->
+        <div class="insignia-stage" id="insignia-stage" aria-label="Escenario 3D con esferas orbitales interactivas">
+          <canvas id="insignia-canvas" class="insignia-canvas"></canvas>
+          <div class="orb-labels" id="orb-labels" aria-label="Accesos orbitales">
+            <a class="orb-tag" href="renders.html" data-orb="0">
+              <span class="orb-num tabular">01</span>
+              <span class="orb-name">Renders</span>
+              <span class="orb-hint">4 series · 12 cámaras</span>
+            </a>
+            <a class="orb-tag" href="simulaciones.html" data-orb="1">
+              <span class="orb-num tabular">02</span>
+              <span class="orb-name">Simulaciones</span>
+              <span class="orb-hint">Paramétrico · WebGL · BIM</span>
+            </a>
+            <a class="orb-tag" href="proyectos.html" data-orb="2">
+              <span class="orb-num tabular">03</span>
+              <span class="orb-name">Proyectos</span>
+              <span class="orb-hint">CITE H₂ · Sostenibilidad</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Rail numérico vertical izquierdo (01 Inicio · 02 Renders · 03 Simulaciones · 04 Proyectos) -->
+        <nav class="hud-rail" id="hud-rail" aria-label="Control orbital por pasos">
+          <button type="button" data-beat="0" aria-current="true" class="tabular" aria-label="01 Órbita libre">01</button>
+          <button type="button" data-beat="1" class="tabular" aria-label="02 Enfocar Renders">02</button>
+          <button type="button" data-beat="2" class="tabular" aria-label="03 Enfocar Simulaciones">03</button>
+          <button type="button" data-beat="3" class="tabular" aria-label="04 Enfocar Proyectos">04</button>
+        </nav>
+
+        <!-- Bloque inferior izquierdo -->
+        <div class="hud-left-foot">
+          <div class="hud-year-block">
+            <h1 class="hud-title">NOKTAR <span class="tabular">2026</span></h1>
+            <div class="hud-meta-line">
+              <svg class="crosshair" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M2 12h20" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+              <div class="hud-coords tabular">
+                <span id="hud-state-line">ÓRBITA LIBRE · 3 MÓDULOS</span>
+                <span>12°02'S 77°01'W · LIMA</span>
+              </div>
+            </div>
+          </div>
+          <div class="hud-socials">
+            <a href="https://www.instagram.com/folh.io/" target="_blank" rel="noopener">Instagram</a>
+            <button type="button" class="inline-copy" id="copy-email" data-email="n00254578@upn.pe">n00254578@upn.pe</button>
+          </div>
+        </div>
+
+        <!-- Indicador inferior central -->
+        <div class="hud-scroll" id="hud-scroll" aria-hidden="true">
+          <span id="hud-scroll-label">SCROLL · ENFOCAR ESFERAS</span>
+          <i></i>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script src="lib/gsap/gsap.min.js"></script>
+  <script src="lib/gsap/ScrollTrigger.min.js"></script>
+  <script src="lib/lenis/lenis.min.js"></script>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

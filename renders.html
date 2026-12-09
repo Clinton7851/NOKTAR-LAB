@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#060709">
+  <title>Renders · NOKTAR LAB</title>
+  <meta name="description" content="Archivo de visualización CGI 3:2 de NOKTAR LAB: Blender Cycles + DaVinci Resolve sRGB.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23060709'/%3E%3Cpath d='M8 23V9l10 14V9M22 9v14' fill='none' stroke='%23ECEAE4' stroke-width='2.2' stroke-linecap='square'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="lib/tokens.css">
+  <link rel="stylesheet" href="lib/lenis/lenis.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="page-sub">
+  <header class="topbar is-scrolled" id="top">
+    <a class="brand" href="index.html" aria-label="NOKTAR LAB — Volver al inicio">
+      <svg class="brand-mark" viewBox="0 0 28 18" aria-hidden="true">
+        <path d="M2 16V2l11 14V2M19 2v14M19 9h7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter"/>
+      </svg>
+      <span>NOKTAR LAB</span>
+    </a>
+
+    <nav class="nav" aria-label="Principal">
+      <a href="renders.html" aria-current="page"><span>Renders</span><i aria-hidden="true">+</i></a>
+      <a href="simulaciones.html"><span>Simulaciones</span><i aria-hidden="true">+</i></a>
+      <a href="proyectos.html"><span>Proyectos</span><i aria-hidden="true">+</i></a>
+    </nav>
+
+    <a class="nav-cta" href="index.html">← Inicio</a>
+  </header>
+
+  <main class="sub-main">
+    <section class="archive" id="renders" aria-labelledby="t-renders">
+      <header class="section-head">
+        <div>
+          <h1 class="sub-title" id="t-renders">Renders</h1>
+          <p class="section-lead">Visualización de interiores en relación 3:2, renderizada en Blender Cycles y gradada en sRGB con DaVinci&nbsp;Resolve.</p>
+        </div>
+        <div class="section-controls">
+          <div class="filters" role="group" aria-label="Filtrar renders">
+            <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">Todas <span class="tabular">04</span></button>
+            <button type="button" class="filter" data-filter="brutalista" aria-pressed="false">Brutalista <span class="tabular">01</span></button>
+            <button type="button" class="filter" data-filter="cocinas" aria-pressed="false">Cocinas <span class="tabular">03</span></button>
+          </div>
+          <button class="btn btn-ghost btn-archive-all" id="open-all-cams" type="button">
+            <span>Ver 12 cámaras</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/></svg>
+          </button>
+        </div>
+      </header>
+
+      <div class="series-list" id="series-list">
+        <article class="series-row" data-series="0" data-cat="brutalista">
+          <div class="series-media">
+            <button class="series-hero-btn" type="button" data-open-series="0" aria-label="Abrir Concreto Brutalista en pantalla completa">
+              <img class="series-hero-img" src="media/cocina1-cam01.webp" width="1920" height="1280" alt="Comedor brutalista en concreto aparente con monolito de piedra y luminaria colgante negra">
+            </button>
+            <div class="cam-strip" aria-label="Cámaras de Concreto Brutalista">
+              <button type="button" class="cam-thumb is-active" data-series="0" data-cam="0" aria-label="Ver cámara 1"><img src="media/cocina1-cam01.webp" width="240" height="160" alt="" loading="lazy"><span class="tabular">01</span></button>
+              <button type="button" class="cam-thumb" data-series="0" data-cam="1" aria-label="Ver cámara 2"><img src="media/cocina1-cam02.webp" width="240" height="160" alt="" loading="lazy"><span class="tabular">02</span></button>
+              <button type="button" class="cam-thumb" data-series="0" data-cam="2" aria-label="Ver cámara 3"><img src="media/cocina1-cam03.webp" width="240" height="160" alt="" loading="lazy"><span class="tabular">03</span></button>
+              <button type="button" class="cam-thumb" data-series="0" data-cam="3" aria-label="Ver cámara 4"><img src="media/cocina1-cam04.webp" width="240" height="160" alt="" loading="lazy"><span class="tabular">04</span></button>
+            </div>
+          </div>
+          <div class="series-info">
+            <div class="series-top">
+              <h2>Concreto Brutalista</h2>
+              <p>Comedor monolítico en concreto encofrado con patio de luz cenital, roca escultórica y mobiliario negro de líneas puras.</p>
+            </div>
+            <dl class="specs">
+              <div><dt>Serie</dt><dd class="tabular">01 · Interiores CGI</dd></div>
+              <div><dt>Motor</dt><dd>Blender Cycles</dd></div>
+              <div><dt>Gradación</dt><dd>DaVinci · FilmLook sRGB</dd></div>
+              <div><dt>Cámaras</dt><dd class="tabular">04 · 3000×2000 (3:2)</dd></div>
+              <div><dt>Plantas</dt><dd>Documentación en curso</dd></div>
+            </dl>
+            <button class="btn-link" type="button" data-open-series="0">
+              <span>Abrir 4 cámaras</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/></svg>
+            </button>
+          </div>
+        </article>
+
+        <article class="series-row" data-series="1" data-cat="cocinas">
+          <div class="series-media">
+            <button class="series-hero-btn" type="button" data-open-series="1" aria-label="Abrir Cocina Pizarra en pantalla completa">
+              <img class="series-hero-img" src="media/cocina2-cam01.webp" width="1920" height="1280" alt="Cocina gris pizarra con encimera de granito, mesa de nogal con vela encendida y lluvia en la ventana" loading="lazy">
+            </button>
+            <div class="cam-strip" aria-label="Cámaras de Cocina Pizarra">
+              <button type="button" class="cam-thumb is-active" data-series="1" data-cam="0" aria-label="Ver cámara 1"><img src="media/cocina2-cam01.webp" width="240" height="160" alt="" loading="lazy"><span class="tabular">01</span></button>
+              <button type="button" class="cam-thumb" data-series="1" data-cam="1" aria-label="Ver cámara 2"><img src="media/cocina2-cam02.webp" width="240" height="160" alt="" loading="lazy"><span class="tabular">02</span></button>
+              <button type="button" class="cam-thumb" data-series="1" data-cam="2" aria-label="Ver cámara 3"><img src="media/cocina2-cam04.webp" width="240" height="160" alt="" loading="lazy"><span class="tabular">03</span></button>
+            </div>
+          </div>
+          <div class="series-info">
+            <div class="series-top">
+              <h2>Cocina Pizarra</h2>
+              <p>Atmósfera de tarde lluviosa con mobiliario mate azul-pizarra, granito moteado, nogal oscuro y punto cálido de vela sobre la mesa.</p>
+            </div>
+            <dl class="specs">
+              <div><dt>Serie</dt><dd class="tabular">02 · Cocinas CGI</dd></div>
+              <div><dt>Motor</dt><dd>Blender Cycles</dd></div>
+              <div><dt>Gradación</dt><dd>DaVinci&nbsp;Resolve · sRGB</dd></div>
+              <div><dt>Cámaras</dt><dd class="tabular">03 · 3000×2000 (3:2)</dd></div>
+              <div><dt>Plantas</dt><dd>Documentación en curso</dd></div>
+            </dl>
+            <button class="btn-link" type="button" data-open-series="1">
+              <span>Abrir 3 cámaras</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/></svg>
+            </button>
+          </div>
+        </article>
+
+        <article class="series-row" data-series="2" data-cat="cocinas">
+          <div class="series-media">
+            <button class="series-hero-btn" type="button" data-open-series="2" aria-label="Abrir Galería Oliva en pantalla completa">
+              <img class="series-hero-img" src="media/cocina3-cam01.webp" width="1920" height="1280" alt="Cocina en galería minimalista gris oliva con salpicadero de madera cálida y tira LED" loading="lazy">
+            </button>
+            <div class="cam-strip" aria-label="Cámaras de Galería Oliva">
+              <button type="button" class="cam-thumb is-active" data-series="2" data-cam="0" aria-label="Ver cámara 1"><img src="media/cocina3-cam01.webp" width="240" height="160" alt="" loading="lazy"><span class="tabular">01</span></button>
+              <button type="button" class="cam-thumb" data-series="2" data-cam="1" aria-label="Ver cámara 2"><img src="media/cocina3-cam02.webp" width="240" height="160" alt="" loading="lazy"><span class="tabular">02</span></button>
+            </div>
+          </div>
+          <div class="series-info">
+            <div class="series-top">
+              <h2>Galería Oliva</h2>
+              <p>Cocina lineal compacta con frentes lacados gris oliva, encimera y respaldo en roble cepillado e iluminación indirecta rasante.</p>
+            </div>
+            <dl class="specs">
+              <div><dt>Serie</dt><dd class="tabular">03 · Cocinas CGI</dd></div>
+              <div><dt>Motor</dt><dd>Blender Cycles</dd></div>
+              <div><dt>Gradación</dt><dd>DaVinci · FilmOlive sRGB</dd></div>
+              <div><dt>Cámaras</dt><dd class="tabular">02 · 3000×2000 (3:2)</dd></div>
+              <div><dt>Plantas</dt><dd>Documentación en curso</dd></div>
+            </dl>
+            <button class="btn-link" type="button" data-open-series="2">
+              <span>Abrir 2 cámaras</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/></svg>
+            </button>
+          </div>
+        </article>
+
+        <article class="series-row" data-series="3" data-cat="cocinas">
+          <div class="series-media">
+            <button class="series-hero-btn" type="button" data-open-series="3" aria-label="Abrir Cocina Aurora en pantalla completa">
+              <img class="series-hero-img" src="media/cocina4-cam01.webp" width="1920" height="1280" alt="Cocina contemporánea con salpicadero de terrazo, gabinetes de roble e isla de nogal oscuro" loading="lazy">
+            </button>
+            <div class="cam-strip" aria-label="Cámaras de Cocina Aurora">
+              <button type="button" class="cam-thumb is-active" data-series="3" data-cam="0" aria-label="Ver cámara 1"><img src="media/cocina4-cam01.webp" width="240" height="160" alt="" loading="lazy"><span class="tabular">01</span></button>
+              <button type="button" class="cam-thumb" data-series="3" data-cam="1" aria-label="Ver cámara 2"><img src="media/cocina4-cam03.webp" width="240" height="160" alt="" loading="lazy"><span class="tabular">02</span></button>
+              <button type="button" class="cam-thumb" data-series="3" data-cam="2" aria-label="Ver cámara 3"><img src="media/cocina4-cam04.webp" width="240" height="160" alt="" loading="lazy"><span class="tabular">03</span></button>
+            </div>
+          </div>
+          <div class="series-info">
+            <div class="series-top">
+              <h2>Cocina Aurora</h2>
+              <p>Espacio abierto de cocina y comedor con barra monolítica de terrazo y nogal, carpintería superior en roble natural y luz de mañana.</p>
+            </div>
+            <dl class="specs">
+              <div><dt>Serie</dt><dd class="tabular">04 · Cocinas CGI</dd></div>
+              <div><dt>Motor</dt><dd>Blender Cycles</dd></div>
+              <div><dt>Gradación</dt><dd>DaVinci · Aurora sRGB</dd></div>
+              <div><dt>Cámaras</dt><dd class="tabular">03 · 3000×2000 (3:2)</dd></div>
+              <div><dt>Plantas</dt><dd>Documentación en curso</dd></div>
+            </dl>
+            <button class="btn-link" type="button" data-open-series="3">
+              <span>Abrir 3 cámaras</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/></svg>
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="contact" id="contacto">
+    <div class="contact-inner">
+      <div class="contact-main">
+        <h2>Disponible para estudios de arquitectura y proyectos CGI</h2>
+        <p>Escríbeme para oportunidades laborales en arquitectura, diseño de interiores, BIM o encargos de visualización 3D.</p>
+      </div>
+      <div class="contact-actions">
+        <div class="email-bar">
+          <a class="email-address" href="mailto:n00254578@upn.pe">n00254578@upn.pe</a>
+          <button class="btn-copy" id="copy-email" type="button" data-email="n00254578@upn.pe">Copiar correo</button>
+        </div>
+        <div class="social-links">
+          <a class="btn btn-ghost" href="simulaciones.html">Simulaciones →</a>
+          <a class="btn btn-ghost" href="proyectos.html">Proyectos →</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bar">
+      <span>NOKTAR LAB · Clinton</span>
+      <span class="tabular">Lima, Perú · 2026</span>
+      <span>Todos los derechos reservados</span>
+    </div>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Visor de cámaras 3:2">
+    <div class="lb-head">
+      <div class="lb-title">
+        <span id="lb-series-num" class="tabular">01</span>
+        <strong id="lb-series-name">Concreto Brutalista</strong>
+        <span id="lb-cam-meta" class="tabular">CAM 01 / 04 · 3000×2000 · Cycles · FilmLook</span>
+      </div>
+      <button class="lb-close" id="lb-close" type="button" aria-label="Cerrar visor">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square"/></svg>
+      </button>
+    </div>
+    <div class="lb-body">
+      <button class="lb-nav lb-prev" id="lb-prev" type="button" aria-label="Cámara anterior">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square"/></svg>
+      </button>
+      <figure class="lb-figure"><img id="lb-img" src="media/cocina1-cam01.webp" alt=""></figure>
+      <button class="lb-nav lb-next" id="lb-next" type="button" aria-label="Siguiente cámara">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square"/></svg>
+      </button>
+    </div>
+    <div class="lb-strip" id="lb-strip" aria-label="Cámaras disponibles"></div>
+  </dialog>
+
+  <script src="lib/gsap/gsap.min.js"></script>
+  <script src="lib/gsap/ScrollTrigger.min.js"></script>
+  <script src="lib/lenis/lenis.min.js"></script>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

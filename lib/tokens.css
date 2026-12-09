@@ -1,0 +1,65 @@
+/* NOKTAR LAB — Design Tokens (Monolith Stage) */
+
+@font-face {
+  font-family: "Host Grotesk";
+  src: url("fuentes/host-grotesk-latin.woff2") format("woff2");
+  font-weight: 300 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Host Grotesk";
+  src: url("fuentes/host-grotesk-latin-ext.woff2") format("woff2");
+  font-weight: 300 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Geist";
+  src: url("fuentes/geist-latin.woff2") format("woff2");
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Geist";
+  src: url("fuentes/geist-latin-ext.woff2") format("woff2");
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* Palette — calibrated obsidian & warm bone (zero chromatic UI noise) */
+  --bg-void: #060709;
+  --bg-stage: #0B0D11;
+  --bg-surface: #111318;
+  --bg-elevated: #181B22;
+
+  --ink-primary: #ECEAE4;
+  --ink-secondary: #A9ADB5;
+  --ink-muted: #8A8F99;
+
+  --line-hairline: rgba(236, 234, 228, 0.11);
+  --line-strong: rgba(236, 234, 228, 0.28);
+  --line-active: rgba(236, 234, 228, 0.85);
+
+  /* Typography */
+  --font-display: "Host Grotesk", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: "Geist", -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Spacing & Layout */
+  --gutter: clamp(20px, 3.8vw, 56px);
+  --max-w: 1380px;
+  --nav-h: 72px;
+
+  /* Depth & Motion */
+  --shadow-plate: 0 28px 72px -18px rgba(0, 0, 0, 0.82), 0 8px 24px -8px rgba(0, 0, 0, 0.65);
+  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-fast: 180ms;
+  --dur-med: 420ms;
+  --dur-slow: 720ms;
+}
